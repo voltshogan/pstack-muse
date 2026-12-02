@@ -1,0 +1,5 @@
+name: "principle-encode-lessons-in-structure"
+title: "Principle: Encode Lessons in Structure"
+description: "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text."
+category: "Work and knowledge"
+include_in_prompt: false

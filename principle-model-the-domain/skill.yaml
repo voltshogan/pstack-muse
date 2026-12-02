@@ -1,0 +1,5 @@
+name: "principle-model-the-domain"
+title: "Principle: Model the Domain"
+description: "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files."
+category: "Work and knowledge"
+include_in_prompt: false

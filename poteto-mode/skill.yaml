@@ -1,0 +1,5 @@
+name: "poteto-mode"
+title: "Poteto Mode Router"
+description: "Router for rigorous engineering work: matches a task to a playbook, runs the principles, delegates to subagents with written briefs, and verifies before done. Invoke by name for multi-step engineering tasks; gated skills trigger only through it."
+category: "Work and knowledge"
+include_in_prompt: false
