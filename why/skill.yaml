@@ -1,0 +1,5 @@
+name: "why"
+title: "Why"
+description: "Answer 为什么这样定 / 这数字哪来的 from the record only: memory, chat decisions, Drive, GitHub, quoted with source and date, inference marked, gaps stated. Classifies decided vs suggested-not-adopted vs superseded vs unrecorded, so settled calls are not re-raised."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "ketchup"
+title: "Ketchup Catch-Up"
+description: "Read-only catch-up after time away: what changed since hodge's last message, and every item waiting on his decision with source, evidence, risk, and a recommendation. Triggers on 现在什么情况 / 我不在时发生了什么 / 还有什么等我定. Not a decision log; that is show-me-your-work."
+category: "Work and knowledge"
+include_in_prompt: true

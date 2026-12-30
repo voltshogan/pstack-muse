@@ -1,0 +1,5 @@
+name: "session-handoff"
+title: "Session Handoff"
+description: "Pause long work cleanly and resume it cold: a resume note with intent, progress, verified-to-where, baseline version, and Drive/GitHub/Space state; on pickup, rebuild done vs pending without redoing finished work. Invoke by name. Catch-up reporting is ketchup."
+category: "Work and knowledge"
+include_in_prompt: false

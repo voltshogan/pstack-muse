@@ -1,6 +1,7 @@
 # pstack-muse
 
-A port of the **pstack** minimal set, adapted for **Muse** (Meta's personal
+A port of the **pstack** minimal set plus a second batch of companion
+skills, adapted for **Muse** (Meta's personal
 AI agent). pstack turns a coding agent into a rigorous engineering team:
 go deep before going fast, write less but higher-quality code, and verify
 with real runtime evidence before calling a job done.
@@ -19,7 +20,7 @@ her everyday workflow as open source — this port would not exist without it.
 
 ## What is included
 
-30 skills, each a directory with `SKILL.md` + `skill.yaml`:
+38 skills, each a directory with `SKILL.md` + `skill.yaml`:
 
 - `poteto-mode` — the router. Start a task here: it matches one of three
   playbooks, writes the steps into tracked items, delegates via subagents,
@@ -32,6 +33,27 @@ her everyday workflow as open source — this port would not exist without it.
 - `blast-radius`, `benchmark-checklist`, `tdd` — the verification trio.
 - `show-me-your-work` — decision-log discipline for long or unattended
   tasks (includes a small benign local TSV append script, `log.sh`).
+- `ketchup` — read-only catch-up after time away: what changed since the
+  user's last message, and every item waiting on their decision with
+  source, evidence, risk, and a recommendation.
+- `interrogate` — adversarial review: independent subagents try to break
+  a change or design, and a finding survives only with runtime evidence
+  or a cited source line. Reports only; does not fix.
+- `sharpen` — make a task or prompt deeper, not bigger: four questions,
+  then a rewritten prompt. Does not do the task.
+- `why` — answer "why was this decided / where did this number come
+  from" from the record only, quoted with source and date, inference
+  marked, gaps stated.
+- `correct` + `reflect` — a pair: `correct` turns repeated mistake
+  classes into structural checks that must fail on a real past error;
+  `reflect` mines the current conversation for lessons and routes them
+  to skill edits, applied only after approval.
+- `session-handoff` — pause and resume long work safely (merges the
+  upstream `pause-safely` and `session-pickup` playbooks): a cold-start
+  resume note on pause, and a done-vs-pending rebuild on pickup.
+- `swarm` — parallel fan-out discipline: declared slices, uniform
+  PASS/ISSUES/BLOCKED reports with evidence anchors, unanchored results
+  discarded and re-dispatched once.
 
 ## What was adapted
 
@@ -43,9 +65,13 @@ per-role model selection and no reasoning-budget knob. So:
   here are independent briefs on the same model — the files say so wherever
   upstream promised a cross-vendor panel.
 - **Invocation discipline**: upstream's `disable-model-invocation: true`
-  is expressed as `include_in_prompt: false` in every `skill.yaml`, plus an
-  explicit rule in the router: these skills trigger only when the router or
-  the user invokes them by name.
+  is expressed as `include_in_prompt: false` in `skill.yaml`, plus an
+  explicit rule in the router: those skills trigger only when the router
+  or the user invokes them by name. Three high-frequency skills are the
+  exception — `ketchup`, `sharpen`, and `why` carry
+  `include_in_prompt: true` with narrow trigger descriptions, so Muse
+  can match them automatically when the user asks where things stand,
+  asks to sharpen a prompt, or asks why something was decided.
 - **Harness mechanics translated**: todolist → tracking tracked items;
   Task/subagent delegation → subagent spawn with a written brief; `/loop` →
   iteration via shell or scheduled workflow; Cursor-only features (BugBot,

@@ -17,10 +17,14 @@ is called done. It does not do the work itself.
   judgment. A second opinion is a fresh subagent with an independent
   brief and the same evidence: it checks reasoning, not a different
   vendor's blind spot. Say so when it matters.
-- **Invocation discipline.** Every skill in this set has
-  `include_in_prompt: false`. These skills trigger only when this
-  router or the user invokes them by name, never spontaneously. The
-  principles trigger only through this router's Principles section.
+- **Invocation discipline.** Most skills in this set have
+  `include_in_prompt: false` and trigger only when this router or the
+  user invokes them by name, never spontaneously. Three exceptions
+  added 2026-12-30 have `include_in_prompt: true` and may match on
+  their descriptions: **ketchup** (catch-up after time away), **why**
+  (why was this decided, from the record), and **sharpen** (deepen a
+  prompt before delegating). The principles trigger only through this
+  router's Principles section.
 - **Hodge's rules govern.** The 10 working rules in `~/AGENTS.md` also
   govern every routed task and take precedence on any conflict: never
   claim done or confirmed without checking; a stop, pause, or audit
@@ -145,6 +149,28 @@ Large, cross-cutting, or unattended work, or a task no playbook fits:
 run the router itself. Restate the goal, name the data shape, sequence
 the work into verifiable units, delegate with briefs, verify each unit,
 and log the trail with **show-me-your-work**.
+
+## Companion skills
+
+Adapted alongside this router, routed to by name (except the three
+`include_in_prompt: true` skills noted above):
+
+- **ketchup**: hodge returns after time away; read-only catch-up plus
+  every item waiting on his decision. Not a decision log.
+- **why**: why was this decided or where did this number come from;
+  answer from the record before re-raising a settled call.
+- **sharpen**: before delegating a large task, deepen the prompt;
+  rewrites the prompt only, never does the task.
+- **interrogate**: adversaries attack a change, design, or audit
+  object; only run-proven findings survive; report, never fix.
+  Arbitrating existing audit reports is a different skill.
+- **swarm**: parallel slices of one job, one aggregated report with
+  evidence anchors; gaps never count as passes.
+- **correct** and **reflect**: repeated mistakes become enforced
+  structure (correct); one conversation's lessons become proposed
+  skill edits awaiting his approval (reflect).
+- **session-handoff**: pause long work with a cold-start resume note,
+  or pick it up without redoing finished work.
 
 ## Opening a PR
 

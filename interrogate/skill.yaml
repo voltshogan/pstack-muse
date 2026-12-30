@@ -1,0 +1,5 @@
+name: "interrogate"
+title: "Interrogate"
+description: "Adversarial review that generates findings: parallel subagent adversaries try to break a change, design, or audit object; only findings proven by a run or exact source line survive. Report only, never fix. Invoke by name; arbitrating existing audit reports is audit_arbitration_consolidation."
+category: "Work and knowledge"
+include_in_prompt: false

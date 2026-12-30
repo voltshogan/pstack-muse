@@ -1,0 +1,5 @@
+name: "correct"
+title: "Correct"
+description: "Turn repeated corrections into structure: mistake classes (twice counts), fixed at the highest level that works, each new check proven to fail on a real past mistake, with a rule-to-enforcement table. Invoke by name. Mining one conversation for skill edits is reflect."
+category: "Work and knowledge"
+include_in_prompt: false

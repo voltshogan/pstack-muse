@@ -1,0 +1,5 @@
+name: "sharpen"
+title: "Sharpen"
+description: "Make a task or prompt deeper, not bigger: four questions (what a top professional would add, rawest material, methods and tools, external check), then a rewritten prompt ready to send. Use before delegating large tasks or when hodge asks to 打磨提示词. Does not do the task."
+category: "Work and knowledge"
+include_in_prompt: true

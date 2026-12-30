@@ -5,6 +5,18 @@ The skills in the `poteto-mode`, `poteto-principles`, `principle-*`,
 directories in this folder are adapted from **pstack** by Lauren Tan
 (@poteto), Copyright (c) 2026 Lauren Tan, MIT License.
 
+Second batch, adapted 2026-12-30 with hodge's approval after a
+read-only comparison against upstream: `ketchup`, `interrogate`,
+`sharpen`, `why`, `correct`, `reflect`, `session-handoff` (upstream
+`pause-safely` and `session-pickup` playbooks merged into one skill),
+and `swarm`. Same adaptation rules as below, plus: upstream review
+panels and parallel-runner machinery were inlined as Muse subagent
+fan-out with rerun verification and an explicit same-model limit;
+repo/PR/CI objects were replaced with hodge's actual surfaces (Drive,
+GitHub mirror, Space, drawings, thesis drafts, tracked items);
+`correct`/`reflect` destinations are these custom skills, with
+`~/AGENTS.md` and `~/MEMORY.md` changes requiring his approval.
+
 Source: https://github.com/cursor/plugins (folder `pstack/`, main branch).
 
 What was adapted, not copied verbatim:
@@ -26,6 +38,10 @@ What was adapted, not copied verbatim:
   here as `include_in_prompt: false` in each `skill.yaml`, plus an
   explicit invocation discipline in the router skill: these skills
   trigger only when the router or the user invokes them by name.
+  Exception, second batch: `ketchup`, `why`, and `sharpen` carry
+  `include_in_prompt: true` with trigger-scoped descriptions, so they
+  can match when hodge asks for a catch-up, a decision's source, or a
+  deeper prompt. The other five second-batch skills stay `false`.
 
 Explicitly excluded (not ported): `setup-pstack`, `make-bot-ui`, the
 `benny` automation pack, the shipping/autopilot/babysit/worktree-cleanup

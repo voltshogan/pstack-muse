@@ -1,0 +1,5 @@
+name: "swarm"
+title: "Swarm"
+description: "Fan out parallel subagents over slices of one job, one aggregated report: declared shape, PASS / ISSUES / BLOCKED with evidence anchors, unanchored results respawned once, gaps never passes. Invoke by name. Adversaries on one target is interrogate."
+category: "Work and knowledge"
+include_in_prompt: false
